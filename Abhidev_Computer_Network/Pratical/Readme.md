@@ -1,3 +1,0 @@
-Pratical
-
-Owner: Abhidev

@@ -1,3 +1,0 @@
-Skill
-
-Owner: Abhidev
